@@ -1,0 +1,213 @@
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  background: #10131c;
+  color: #f1f3fa;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+header h1 {
+  font-size: 27px;
+  margin-bottom: 5px;
+  color: #65d9bc;
+}
+
+header p {
+  font-size: 13px;
+  color: #9ca8bc;
+}
+
+/* MAIN LAYOUT */
+
+main {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* PANEL */
+
+.panel {
+  background: #1b2130;
+  border: 1px solid #30394c;
+  border-radius: 13px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.panel h2 {
+  font-size: 16px;
+  color: #65d9bc;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* LABEL */
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #bdc9dc;
+  margin-bottom: 13px;
+}
+
+/* SELECT */
+
+select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px;
+  background: #293348;
+  color: white;
+  border: 1px solid #46536a;
+  border-radius: 8px;
+}
+
+/* BUTTONS */
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #087e71;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 3px;
+}
+
+button:active {
+  transform: scale(0.97);
+  opacity: 0.8;
+}
+
+#panic {
+  background: #a33c50;
+}
+
+/* SLIDERS */
+
+input[type="range"] {
+  display: block;
+  width: 100%;
+  margin-top: 9px;
+  accent-color: #65d9bc;
+}
+
+/* PIANO */
+
+
+#piano {
+  width: 100%;
+  height: 155px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  touch-action: pan-x;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 5px;
+}
+
+.piano-keyboard {
+  position: relative;
+  display: flex;
+  width: max-content;
+  height: 145px;
+}
+
+.piano-keyboard button {
+  position: relative;
+  flex-shrink: 0;
+  margin: 0;
+  user-select: none;
+  touch-action: pan-x;
+  cursor: pointer;
+}
+
+.piano-keyboard .white-key {
+  width: 42px;
+  height: 140px;
+  border: 1px solid #aeb5c1;
+  border-radius: 0 0 6px 6px;
+  background: #f4f5f8;
+  color: #18202b;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 0 0 9px;
+  font-size: 10px;
+  z-index: 1;
+}
+
+.piano-keyboard .black-key {
+  position: absolute;
+  top: 0;
+  width: 26px;
+  height: 90px;
+  border: 1px solid #111;
+  border-radius: 0 0 5px 5px;
+  background: #171b25;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 0 0 7px;
+  font-size: 8px;
+  z-index: 2;
+}
+
+.piano-keyboard .white-key.active {
+  background: #65d9bc;
+}
+
+.piano-keyboard .black-key.active {
+  background: #087e71;
+}
+
+
+/* NOTE DISPLAY */
+
+.display {
+  text-align: center;
+  padding: 25px;
+  background: #0b1019;
+}
+
+#note {
+  font-size: 40px;
+  font-weight: bold;
+  color: #65d9bc;
+}
+
+#frequency {
+  font-size: 13px;
+  color: #aab9d0;
+  margin-top: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 400px) {
+  body {
+    padding: 12px;
+  }
+
+  .panel {
+    padding: 13px;
+  }
+
+  header h1 {
+    font-size: 23px;
+  }
+}
